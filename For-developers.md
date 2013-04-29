@@ -18,12 +18,13 @@ To add support for some special buffers you need to:
 
 Functions stack:
 
-* wg-write-session-file
-  * wg-perform-session-maintenance
-     * wg-update-current-workgroup-working-wconfig
-     * wg-update-all-base-wconfigs
-     * wg-gc-bufs
-     * wg-gc-buf-uids
-     * wg-update-buf-list
-  * wg-write-sexp-to-file
-     * wg-pickel-all-session-parameters
+* **wg-write-session-file**
+  * **wg-perform-session-maintenance**
+     * **wg-update-current-workgroup-working-wconfig**
+         * **wg-frame-to-wconfig**       _(serialization (a wg-wconfig) of Emacs frame)_
+     * **wg-update-all-base-wconfigs**
+     * **wg-gc-bufs**
+     * **wg-gc-buf-uids**
+     * **wg-update-buf-list**
+  * **wg-write-sexp-to-file**
+     * **wg-pickel-all-session-parameters**
