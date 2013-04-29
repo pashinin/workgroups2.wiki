@@ -28,3 +28,4 @@ Functions stack:
      * **wg-update-buf-list** _(Update all bufs in `wg-buf-list` corresponding to buffers in BUFFER-LIST)_
   * **wg-write-sexp-to-file**
      * **wg-pickel-all-session-parameters**
+         * **wg-current-session**
