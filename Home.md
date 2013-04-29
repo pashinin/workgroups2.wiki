@@ -1,1 +1,1 @@
-[For developers](For-developers)
+[For developers](wiki/For-developers)
