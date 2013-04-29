@@ -1,1 +1,1 @@
-Welcome to the workgroups2 wiki!
+[For developers](For developers)
