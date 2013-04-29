@@ -23,8 +23,8 @@ Functions stack:
      * **wg-update-current-workgroup-working-wconfig**
          * **wg-frame-to-wconfig**       _(serialization (a wg-wconfig) of Emacs frame)_
      * **wg-update-all-base-wconfigs**
-     * **wg-gc-bufs**
+     * **wg-gc-bufs**  _(Remove bufs from `wg-buf-list` that are no longer needed)_
      * **wg-gc-buf-uids**
-     * **wg-update-buf-list**
+     * **wg-update-buf-list** _(Update all bufs in `wg-buf-list` corresponding to buffers in BUFFER-LIST)_
   * **wg-write-sexp-to-file**
      * **wg-pickel-all-session-parameters**
