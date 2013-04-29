@@ -1,4 +1,4 @@
-## New special buffers support
+## Add new special buffers support
 
 To add support for some special buffers you need to:
 
