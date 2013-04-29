@@ -13,3 +13,15 @@ To add support for some special buffers you need to:
           wg-serialize-shell-buffer
           wg-serialize-eshell-buffer
           wg-serialize-term-buffer)
+
+## What happens when saving?
+
+Functions stack:
+
+* wg-write-session-file
+  * wg-perform-session-maintenance
+     * (wg-update-current-workgroup-working-wconfig)
+     *   (wg-update-all-base-wconfigs)
+     *   (wg-gc-bufs)
+     *   (wg-gc-buf-uids)
+     *   (wg-update-buf-list)
