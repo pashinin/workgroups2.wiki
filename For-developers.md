@@ -20,8 +20,10 @@ Functions stack:
 
 * wg-write-session-file
   * wg-perform-session-maintenance
-     * (wg-update-current-workgroup-working-wconfig)
-     *   (wg-update-all-base-wconfigs)
-     *   (wg-gc-bufs)
-     *   (wg-gc-buf-uids)
-     *   (wg-update-buf-list)
+     * wg-update-current-workgroup-working-wconfig
+     * wg-update-all-base-wconfigs
+     * wg-gc-bufs
+     * wg-gc-buf-uids
+     * wg-update-buf-list
+  * wg-write-sexp-to-file
+     * wg-pickel-all-session-parameters
