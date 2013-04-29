@@ -1,0 +1,1 @@
+Welcome to the workgroups2 wiki!
