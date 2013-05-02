@@ -29,3 +29,11 @@ Functions stack:
   * **wg-write-sexp-to-file**
      * **wg-pickel-all-session-parameters**
          * **wg-current-session**
+
+## wg-update-current-workgroup-working-wconfig
+
+* wg-update-current-workgroup-working-wconfig
+  * wg-current-workgroup
+  * wg-current-wconfig
+     * wg-frame-to-wconfig
+  * wg-set-workgroup-working-wconfig
