@@ -1,1 +1,1 @@
-Modeline string (wgName:~:-:**) is created by function **wg-mode-line-string** in workgroups-functions.el
+Modeline string `(wgName:~:-:**)` is created by function **wg-mode-line-string** in workgroups-functions.el
