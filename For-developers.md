@@ -36,6 +36,7 @@ Functions stack:
   * wg-read-workgroup-name
      * wg-completing-read
          * wg-workgroup-names
+         * **wg-read-buffer-mode**  (ido, iswitchb, fallback)
 
 ## wg-update-current-workgroup-working-wconfig
 
