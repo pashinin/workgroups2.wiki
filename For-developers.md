@@ -37,3 +37,9 @@ Functions stack:
   * wg-current-wconfig
      * wg-frame-to-wconfig
   * wg-set-workgroup-working-wconfig
+
+## Test workgroups
+
+If you put an extension to `~/.emacs.d/elisp/extensions/workgroups2` try to run this command:
+
+    emacs -Q -L ~/.emacs.d/elisp/extensions/workgroups2/src -l cl.el -l workgroups2.el --eval '(workgroups-mode 1)'
