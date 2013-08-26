@@ -30,6 +30,13 @@ Functions stack:
      * **wg-pickel-all-session-parameters**
          * **wg-current-session**
 
+## wg-switch-to-workgroup
+
+* wg-switch-to-workgroup
+  * wg-read-workgroup-name
+     * wg-completing-read
+         * wg-workgroup-names
+
 ## wg-update-current-workgroup-working-wconfig
 
 * wg-update-current-workgroup-working-wconfig
