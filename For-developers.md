@@ -51,3 +51,7 @@ Functions stack:
 If you put an extension to `~/.emacs.d/elisp/extensions/workgroups2` try to run this command:
 
     emacs -Q -L ~/.emacs.d/elisp/extensions/workgroups2/src -l cl.el -l workgroups2.el --eval '(workgroups-mode 1)'
+
+with ido.el
+
+    emacs -Q -L ~/.emacs.d/elisp/extensions/workgroups2/src -l cl.el -l ido.el -l workgroups2.el --eval "(ido-mode t)" --eval "(workgroups-mode 1)"
