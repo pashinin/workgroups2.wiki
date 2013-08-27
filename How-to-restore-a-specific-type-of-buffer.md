@@ -4,7 +4,7 @@ The problem is following:
 
 You can help to solve it. What information is helpful:
 
-1. Extension name that you use (and others are likely using it)
+1. Extension name that you use (and others are likely using it) + `major-mode` variable
 2. Local buffer variables (that may help restoring it)
 3. Specific functions to run (to restore a buffer)
 
