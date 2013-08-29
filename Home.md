@@ -1,4 +1,5 @@
-[Installation](https://github.com/pashinin/workgroups2/wiki/Installation)
+1. [Installation](https://github.com/pashinin/workgroups2/wiki/Installation)
+2. [Configuration](https://github.com/pashinin/workgroups2/wiki/Configuration)
 
 Any problems?
 
