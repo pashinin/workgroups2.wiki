@@ -1,4 +1,4 @@
-```
+```lisp
 (require 'workgroups2)
 ;; Change some settings
 (workgroups-mode 1)        ; put this one at the bottom of .emacs
@@ -13,7 +13,7 @@
 **Prefix key**
 `(setq wg-prefix-key (kbd "C-c z"))`
 
-```
+```lisp
 ;; Change workgroups session file
 (setq wg-default-session-file "~/.emacs.d/.emacs_workgroups")
 
