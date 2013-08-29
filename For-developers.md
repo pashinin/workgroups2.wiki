@@ -1,18 +1,9 @@
-## Add new special buffers support
+## Restoring a buffer
 
-To add support for some special buffers you need to:
+Functions to look into:
 
-* Add `serialize`-`deserialize` functions in `workgroups-specialbufs.el`
-* Add it to special variable `wg-special-buffer-serdes-functions` in `workgroups-variables.el`
-
-        (defcustom wg-special-buffer-serdes-functions
-        '(wg-serialize-Info-buffer
-          wg-serialize-org-agenda-buffer
-          wg-serialize-help-buffer
-          wg-serialize-ielm-buffer
-          wg-serialize-shell-buffer
-          wg-serialize-eshell-buffer
-          wg-serialize-term-buffer)
+* `wg-restore-buffer`, `wg-restore-file-buffer` in **workgroups-wconfig-restore.el**
+* Deserialize functions in **workgroups-specialbufs.el**
 
 ## What happens when saving?
 
