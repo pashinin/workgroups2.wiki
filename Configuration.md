@@ -39,3 +39,13 @@ To display only workgroup name: `[wgName]`
 ```
 (setq wg-mode-line-only-name t)
 ```
+
+## Hooks
+
+You can use these hooks:
+
+```lisp
+workgroups-mode-hook             ; activating Workgroups
+workgroups-mode-exit-hook        ; turning off
+wg-switch-to-workgroup-hook      ; hard to guess
+```
