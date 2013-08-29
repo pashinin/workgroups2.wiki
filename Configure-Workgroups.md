@@ -1,8 +1,12 @@
+First lines you should have:
+
 ```lisp
 (require 'workgroups2)
-;; Change some settings
+;;   ...     <--- Change some settings here
 (workgroups-mode 1)        ; put this one at the bottom of .emacs
 ```
+
+Now let's change some settings:
 
 ## Basic settings
 
@@ -16,4 +20,22 @@
 (global-set-key (kbd "C-S-<pause>") 'wg-save-session)
 (global-set-key (kbd "s-z")         'wg-switch-to-workgroup)
 (global-set-key (kbd "s-/")         'wg-switch-to-previous-workgroup)
+```
+
+## Mode line
+
+Mode line string `(wgName:~:-:**)` is created by function `wg-mode-line-string` in workgroups-functions.el
+
+To customize braces: `[wgName:~:-:**]`
+
+```
+(setq
+ wg-mode-line-decor-left-brace "["
+ wg-mode-line-decor-right-brace "]")
+```
+
+To display only workgroup name: `[wgName]`
+
+```
+(setq wg-mode-line-only-name t)
 ```
