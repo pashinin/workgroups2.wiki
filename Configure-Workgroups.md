@@ -6,16 +6,10 @@
 
 ## Basic settings
 
-**autoload/autosave** (if you use "emacs --daemon" - turn off autoloading)
-
-`(setq wg-use-default-session-file nil)`
-
-**Prefix key**
-`(setq wg-prefix-key (kbd "C-c z"))`
-
 ```lisp
-;; Change workgroups session file
-(setq wg-default-session-file "~/.emacs.d/.emacs_workgroups")
+(setq wg-use-default-session-file nil)  ; autoload/autosave (turn off for "emacs --daemon")
+(setq wg-prefix-key (kbd "C-c z"))                  ; Prefix key
+(setq wg-default-session-file "~/.emacs_session")   ; Session file
 
 ;; Set your own keyboard shortcuts to reload/save/switch WG:
 (global-set-key (kbd "<pause>")     'wg-reload-session)
