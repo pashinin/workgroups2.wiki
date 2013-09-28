@@ -37,6 +37,10 @@ Functions stack:
      * wg-frame-to-wconfig
   * wg-set-workgroup-working-wconfig
 
+## What hooks are used?
+
+* post-command-hook
+
 ## Test workgroups
 
 If you put an extension to `~/.emacs.d/elisp/extensions/workgroups2` try to run this command:
