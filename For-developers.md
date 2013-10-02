@@ -3,6 +3,7 @@
 `(wg-workgroup-list)` - get a list of workgroups  
 `(wg-current-workgroup)` - current workgroup  
 `(wg-workgroup-name (wg-current-workgroup))` - current WG name
+`(wg-workgroup-names)` - a list of all WG names
 
 ## Restoring a buffer
 
