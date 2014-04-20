@@ -58,6 +58,14 @@ Changing main structures may lead to huge problems in compatibility. That's why 
 
 `Parameters` allow you to save your custom data.
 
+For example to set (key, value) pair for current workgroup:
+
+```lisp
+(wg-set-workgroup-parameter (wg-current-workgroup t)            ; current workgroup
+                            'ecb                                ; parameter name
+                            (and (boundp 'ecb-minor-mode) ecb-minor-mode))  ; parameter value
+```
+
 ## Saving everything
 
 Writing objects to file is done in... (function stack):
