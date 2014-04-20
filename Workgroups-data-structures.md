@@ -73,6 +73,11 @@ For example to set (key, value) pair for current workgroup:
                         nil)                         ; default value
 ```
 
+Functions to work with parameters:
+
+For session: `wg-session-parameter`, `wg-set-session-parameter`, `wg-remove-session-parameter`  
+For workgroup: `wg-workgroup-parameter`, `wg-set-workgroup-parameter`, `wg-remove-workgroup-parameter`
+
 ## Saving everything
 
 Writing objects to file is done in... (function stack):
