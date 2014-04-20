@@ -61,9 +61,16 @@ Changing main structures may lead to huge problems in compatibility. That's why 
 For example to set (key, value) pair for current workgroup:
 
 ```lisp
+;; Write (key, value)
 (wg-set-workgroup-parameter (wg-current-workgroup t)            ; current workgroup
                             'ecb                                ; parameter name
                             (and (boundp 'ecb-minor-mode) ecb-minor-mode))  ; parameter value
+```
+```lisp
+;; Read a parameter
+(wg-workgroup-parameter (wg-current-workgroup t)     ; workgroup
+                        'ecb                         ; parameter name
+                        nil)                         ; default value
 ```
 
 ## Saving everything
