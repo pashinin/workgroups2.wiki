@@ -1,5 +1,6 @@
 1. [Installation](https://github.com/pashinin/workgroups2/wiki/Installation)
-2. [Configuration](https://github.com/pashinin/workgroups2/wiki/Configuration)
+1. [Configuration](https://github.com/pashinin/workgroups2/wiki/Configuration)
+1. [Workgroups data structures](https://github.com/pashinin/workgroups2/wiki/Workgroups-data-structures)
 
 Any problems?
 
