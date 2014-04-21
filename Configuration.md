@@ -47,5 +47,5 @@ You can use these hooks:
 ```lisp
 workgroups-mode-hook             ; activating Workgroups
 workgroups-mode-exit-hook        ; turning off
-wg-switch-to-workgroup-hook      ; hard to guess
+wg-switch-to-workgroup-hook      ; when switching to a workgroup
 ```
