@@ -5,3 +5,7 @@
 Any problems?
 
 1. [My buffer hasn't been restored](https://github.com/pashinin/workgroups2/wiki/How-to-restore-a-specific-type-of-buffer)
+
+Tips:
+
+1. [Toggling a specific window layout](https://github.com/pashinin/workgroups2/wiki/Toggling-a-specific-worgroup)
