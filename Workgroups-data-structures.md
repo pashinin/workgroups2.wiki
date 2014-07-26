@@ -37,6 +37,8 @@ Ok, we define a `session` structure in `structs.el`, and you can get the value o
   (buf-list))
 ```
 
+`wg-defstruct` creates functions like `wg-session-...`, `wg-make-session` (to manipulate  structures). So if you have `(wg-defstruct wg session ...)` - then you have `wg-session-file-name` and other defined fields.
+
 ### Read and write
 
 Look at `(wg-defstruct wg session...`. To access objects in `session` use variables like `wg-session-<fieldname>`. The same rule applies to other `defstruct's`.
