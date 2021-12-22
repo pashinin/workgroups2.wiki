@@ -1,13 +1,8 @@
 # With package.el
 
-For Emacs>=24.1 be sure to have these lines in your init file:
+For Emacs>=25.1 be sure to have these lines in your init file:
 
-```lisp
-(require 'package)
-(add-to-list 'package-archives
-             '("melpa" . "http://melpa.milkbox.net/packages/") t)
-(package-initialize)
-```
+See https://melpa.org/#/getting-started on setup.
 
 1. See your packages:  `M-x list-packages <RET>`
 2. Choose `workgroups2` and install.
